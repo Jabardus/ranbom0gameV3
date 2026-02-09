@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Down Shooter</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #000;
+      font-family: Arial, sans-serif;
+    }
+    
+    canvas {
+      display: block;
+      margin: auto;
+      background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2a 100%);
+      cursor: crosshair;
+    }
+    
+    #loading {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #22e0d0;
+      font-size: 24px;
+      font-weight: bold;
+      text-shadow: 0 0 10px #22e0d0;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Loading...</div>
+  <canvas id="game"></canvas>
+  <script src="main.js"></script>
+</body>
+</html>
+ok, you can add some more features, small or big what ever you think can make the game better, lets add some cookies so even if the player leaves the site they will keep their high score and also an audio bug where if you die and you have music volume on it will  play again and it will stack the more you die. also use cookies to save their audio preferences in the options tab, also the text in options tab is a little to close to the audio sliders so they are over lapping, also the controls button does not work so lets fix that and it will show the controls when clicked
